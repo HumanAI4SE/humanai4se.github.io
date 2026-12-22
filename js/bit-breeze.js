@@ -9,6 +9,7 @@
  *   data-streams  number of streams (default 4)
  *   data-seed     any number; the same seed always draws the same streams (default: position on page)
  *   data-wisps    "false" to make every stream span the full width (default: some are shorter wisps)
+ *   data-gusts    "false" to draw the streams without the drifting highlight (cheaper for very large areas)
  *
  * Color and overall strength come from CSS (.bit-breeze in index.html), so light/dark mode
  * and intensity can be tuned without touching this file.
@@ -73,6 +74,7 @@
         var rand = mulberry32(host.__breezeSeed);
         var count = parseInt(host.getAttribute('data-streams'), 10) || 4;
         var wisps = host.getAttribute('data-wisps') !== 'false';
+        var gusts = !reduceMotion && host.getAttribute('data-gusts') !== 'false';
 
         var svg = el('svg', { width: w, height: h, viewBox: '0 0 ' + w + ' ' + h, 'aria-hidden': 'true', focusable: 'false' });
         var defs = el('defs', {});
@@ -108,7 +110,7 @@
             base.appendChild(tp);
             svg.appendChild(base);
 
-            if (!reduceMotion) {
+            if (gusts) {
                 // A soft brighter band that drifts along the stream: the "gust".
                 var gustId = 'bb' + id + 'g' + i;
                 var band = span * 0.3;

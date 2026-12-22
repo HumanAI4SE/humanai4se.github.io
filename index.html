@@ -133,12 +133,62 @@
         color: #a5b4fc;
         opacity: 0.10;
     }
+    /* Page-wide layer: sparse, static streams drifting through the gaps between sections. */
+    .bit-breeze--page {
+        opacity: 0.09;
+    }
     /* A fixed-size patch with soft edges, used where the dot grids used to be. */
     .bit-breeze--patch {
         width: 460px;
         height: 400px;
         -webkit-mask-image: radial-gradient(ellipse at center, #000 40%, transparent 72%);
         mask-image: radial-gradient(ellipse at center, #000 40%, transparent 72%);
+    }
+
+    /* Organizing Committee: give the committee graphic the larger share of the row. */
+    @media (min-width: 1024px) {
+        .oc-grid {
+            grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+            column-gap: 4rem;
+        }
+    }
+
+    /* Call for Papers intro: illustration as the section background, fading into the
+       page color (#f4f4f5, Tailwind zinc-100) at the top and bottom and under the text. */
+    .cfp-hero {
+        background-color: #f4f4f5;
+        background-image: url('/images/call_for_papers.jpeg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    .cfp-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+            linear-gradient(to bottom, #f4f4f5 0%, rgba(244, 244, 245, 0) 14%, rgba(244, 244, 245, 0) 86%, #f4f4f5 100%),
+            rgba(244, 244, 245, 0.84);
+    }
+    .cfp-hero-inner {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+    .cfp-hero-spacer {
+        display: none;
+    }
+    @media (min-width: 1024px) {
+        .cfp-hero::before {
+            background:
+                linear-gradient(to bottom, #f4f4f5 0%, rgba(244, 244, 245, 0) 12%, rgba(244, 244, 245, 0) 88%, #f4f4f5 100%),
+                linear-gradient(90deg, rgba(244, 244, 245, 0) 0%, rgba(244, 244, 245, 0.08) 40%, rgba(244, 244, 245, 0.88) 56%, rgba(244, 244, 245, 0.94) 100%);
+        }
+        .cfp-hero-inner {
+            min-height: 640px;
+        }
+        .cfp-hero-spacer {
+            display: block;
+        }
     }
 </style>
 
@@ -205,7 +255,8 @@
         </div>
     </div>
     
-<main>
+<main class="relative">
+    <div class="bit-breeze bit-breeze--fill bit-breeze--page" data-streams="22" data-seed="7" data-gusts="false" aria-hidden="true"></div>
     
     <div class="hero-banner">
       <div class="hero-banner-inner max-w-screen-xl px-4 mx-auto">
@@ -238,15 +289,16 @@
     </div>
 
     <div class="relative my-4">
-        <div class="lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
+        <div class="bit-breeze bit-breeze--patch" style="right: 0; bottom: -5rem;" data-streams="6" data-seed="37" aria-hidden="true"></div>
+        <div class="oc-grid relative lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
             <div class="relative sm:py-8 lg:py-0">
                 <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
                     <div class="absolute inset-y-0 w-full bg-gray-50 dark:bg-gray-900/10 right-1/2 rounded-r-3xl lg:right-72"></div>
-                        <div class="bit-breeze bit-breeze--patch -ml-3 top-8 left-1/2 lg:-right-8 lg:left-auto lg:top-12" data-streams="6" data-seed="11" aria-hidden="true"></div>
+                        <div class="bit-breeze bit-breeze--patch -ml-3 top-8 left-1/2 lg:-right-8 lg:left-auto lg:top-12" data-streams="7" data-seed="11" aria-hidden="true"></div>
                     </div>
                 <div class="relative w-full h-auto px-4 py-6 mx-auto sm:max-w-3xl sm:px-6 lg:px-0 lg:py-20">
                     <div class="overflow-hidden shadow-xl rounded-2xl">
-                        <!-- IMAGE SLOT: organizing committee graphic (suggested classes: w-full h-auto) -->
+                        <img src="/images/organizing_committee.jpg" width="1200" height="959" class="w-full h-auto" alt="HumanAISE 2027 organizing committee: Yu Huang, Daye Nam, Zhou Yang, Christoph Treude, Kelly Blincoe, and Tom Zimmermann" loading="lazy" />
                     </div>
                 </div>
             </div>
@@ -286,7 +338,7 @@
     </div>
 
     <div class="relative my-4 overflow-hidden">
-        <div class="bit-breeze bit-breeze--fill" data-streams="5" data-seed="17" aria-hidden="true"></div>
+        <div class="bit-breeze bit-breeze--fill" data-streams="7" data-seed="17" aria-hidden="true"></div>
         <div class="relative lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-1 lg:items-start lg:gap-24 lg:px-8">
             <div class="relative sm:py-8 lg:py-0">
                 <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
@@ -379,7 +431,8 @@
 
 
     <div class="relative overflow-hidden sm:pt-6">
-        <div class="bit-breeze bit-breeze--patch" style="right: 0; top: 2rem;" data-streams="6" data-seed="63" aria-hidden="true"></div>
+        <div class="bit-breeze bit-breeze--patch" style="right: 0; top: 2rem;" data-streams="7" data-seed="63" aria-hidden="true"></div>
+        <div class="bit-breeze bit-breeze--patch" style="left: -4rem; bottom: -2rem;" data-streams="6" data-seed="51" aria-hidden="true"></div>
         <div class="relative px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 xl:gap-16 items-center">
                 <!-- Text content on the left -->
@@ -415,38 +468,25 @@
                 </div>
     
                 <!-- Image on the right -->
-                <div class="flex justify-center lg:justify-end mt-8 lg:mt-0">
-                    <div class="relative">
+                <div class="flex justify-center lg:justify-end mt-8 mb-8 lg:mt-0 lg:mb-0">
+                    <div class="relative w-full">
                         <!-- Optional: Add background decoration -->
                         <div
                             class="hidden lg:block absolute inset-0 bg-gray-50 dark:bg-gray-900/10 rounded-3xl transform translate-x-8 translate-y-8 -z-10">
                         </div>
-                        <!-- IMAGE SLOT: mission graphic (suggested classes: w-full max-w-sm rounded-lg shadow-xl) -->
+                        <img src="/images/mission.jpeg" width="938" height="756" class="w-full h-auto rounded-lg shadow-xl" alt="Watercolor illustration of a robot and a developer chatting over coffee, sharing a thought bubble of circuits, networks, and code" loading="lazy" />
                     </div>
                 </div>
             </div>
         </div>
     </div>
     
-    <div class="relative my-4">
-        <div class="lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
-            <div class="relative sm:py-8 lg:py-0">
-                <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
-                    <div class="absolute inset-y-0 w-full bg-gray-50 dark:bg-gray-900/10 right-1/2 rounded-r-3xl lg:right-72"></div>
-                    <div class="bit-breeze bit-breeze--patch -ml-3 top-8 left-1/2 lg:-right-8 lg:left-auto lg:top-12" data-streams="6" data-seed="29" aria-hidden="true"></div>
-                </div>
-                <div class="relative w-half h-auto px-4 py-4 mx-auto sm:max-w-md sm:px-6 lg:px-0 lg:py-20">
-                    <div class="overflow-hidden shadow-xl rounded-2xl">
-                        
-                        
-                        <!-- IMAGE SLOT: call for papers graphic (suggested classes: mx-auto h-auto w-xs) -->
-                        
-                        
-                    </div>
-                </div>
-            </div>
+    <!-- Call for Papers intro: the background illustration (/images/call_for_papers.jpeg) is set in the .cfp-hero CSS -->
+    <div class="cfp-hero relative my-4">
+        <div class="cfp-hero-inner relative lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-center lg:gap-24 lg:px-8">
+            <div class="cfp-hero-spacer" aria-hidden="true"></div>
             <div class="relative max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 lg:px-0">
-                <div class="md:pt-12 sm:pt-6 lg:pt-20">
+                <div>
                     <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
                         Call for Papers
                     </h2>
@@ -469,7 +509,7 @@
     </div>
     
     <div class="relative my-4">
-        <div class="bit-breeze bit-breeze--fill" data-streams="4" data-seed="88" aria-hidden="true"></div>
+        <div class="bit-breeze bit-breeze--fill" data-streams="6" data-seed="88" aria-hidden="true"></div>
         <div class="relative lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
             
             <div class="relative sm:py-8 lg:py-0">
@@ -579,7 +619,7 @@
 -->
     
     <div class="relative mt-12 overflow-hidden">
-        <div class="bit-breeze bit-breeze--fill" data-streams="4" data-seed="42" aria-hidden="true"></div>
+        <div class="bit-breeze bit-breeze--fill" data-streams="5" data-seed="42" aria-hidden="true"></div>
         <!-- <div class="lg:mx-auto lg:max-w-7xl lg:px-8"> -->
         <div class="relative z-10 lg:mx-auto lg:max-w-7xl lg:px-8">
             <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
@@ -887,7 +927,7 @@
                 </div>
                 <!-- Image on the right -->
                 <div class="flex justify-center lg:justify-end">
-                    <!-- IMAGE SLOT: past workshops graphic (suggested classes: w-full max-w-lg rounded-lg) -->
+                    <img src="/images/archive.jpeg" width="1355" height="736" class="w-full h-auto rounded-lg" alt="Watercolor illustration of the same bespectacled person growing up, from a crawling baby to a developer at a laptop" loading="lazy" />
                 </div>
             </div>
         </div>
@@ -899,7 +939,7 @@
 <script src="/js/darkmode.js" defer></script>
 <script src="/js/bit-breeze.js" defer></script>
 <footer class="relative bg-gray-900 pt-24">
-    <div class="bit-breeze bit-breeze--fill bit-breeze--on-dark" data-streams="5" data-seed="123" aria-hidden="true"></div>
+    <div class="bit-breeze bit-breeze--fill bit-breeze--on-dark" data-streams="7" data-seed="123" aria-hidden="true"></div>
 
     <div class="relative max-w-md px-4 py-12 mx-auto overflow-hidden sm:max-w-3xl sm:px-6 lg:max-w-7xl lg:px-8">
         <nav class="flex flex-wrap justify-center -mx-5 -my-2" aria-label="Footer">
