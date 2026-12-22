@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>The 2nd Workshop on Human-Centered AI for Software Engineering | HumanAISE 2026</title>
+    <meta name="description"
+        content="The 2nd Workshop on Human-Centered AI for Software Engineering, co-located with FSE'26 in Montreal, Canada. Where AI4SE meets human insight.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/images/site-logo.svg">
+    <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="The 2nd Workshop on Human-Centered AI for SE">
+    <meta property="og:description" content="Where AI4SE Meets Human Insight - Co-located with FSE'26 in Montreal, Canada">
+    <meta property="og:image" content="https://humanai4se.github.io/images/site-logo.svg">
+    <meta property="og:url" content="https://humanai4se.github.io/archive/2026/">
+	<meta name="generator" content="Hugo 0.123.7">
+    <meta http-equiv="Content-Type" content="text/html" charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+<link rel="manifest" href="/favicon/site.webmanifest">
+<link rel="mask-icon" href="/favicon/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<title itemprop="name"> HumanAISE Workshop (Co-located  with FSE&#39;26 in Montreal, Canada) | The 2nd Workshop on Human-Centered AI for SE
+    
+</title>
+<meta name="description" content="HumanAISE Workshop (Co-located  with FSE&#39;26 in Montreal, Canada)." />
+<meta property="og:title" content="The 2nd Workshop on Human-Centered AI for SE | The 2nd Workshop on Human-Centered AI for SE" />
+<meta name="twitter:title" content="The 2nd Workshop on Human-Centered AI for SE | The 2nd Workshop on Human-Centered AI for SE" />
+<meta itemprop="name" content="The 2nd Workshop on Human-Centered AI for SE | The 2nd Workshop on Human-Centered AI for SE" />
+<meta name="application-name" content="The 2nd Workshop on Human-Centered AI for SE | The 2nd Workshop on Human-Centered AI for SE" />
+<meta property="og:description"
+      content="HumanAISE Workshop (Co-located  with FSE&#39;26 in Montreal, Canada)." />
+<meta property="og:site_name" content="The 2nd Workshop on Human-Centered AI for SE" />
+<meta property="og:url" content="https://humanai4se.github.io/archive/2026/" />
+<meta property="og:locale" content="en">
+<meta property="og:image" content="/images/site-logo.svg" />
+<meta property="og:image:secure_url" content="/images/logo.webp" />
+<meta property="og:type" content="website" />
+
+<script>
+    
+    if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+    } else {
+        document.documentElement.classList.remove('dark')
+    }
+</script>
+
+
+
+<link rel="stylesheet" href="/css/style.css" />
+<style>
+    li.special_announcements {
+        color: #dc2626 !important;
+    }   
+</style>
+
+
+</head>
+
+<body class="bg-zinc-100 dark:bg-gray-800">
+    <div class="top-0 z-50 w-full text-gray-200 bg-gray-900 border-2 border-gray-900 md:sticky border-b-stone-200/10">
+        <div x-data="{ open: false }"
+            class="flex flex-col max-w-full px-4 mx-auto md:items-center md:justify-between md:flex-row md:px-6 lg:px-8">
+            <div class="flex flex-row items-center justify-between p-4">
+                <a href="/" class="flex text-gray-100 transition duration-1000 ease-in-out group">
+                    <img src="/images/site-logo.svg"
+                        class="transition-opacity h-9 w-9 group-hover:opacity-50 group-focus:opacity-70"
+                        alt="The 2nd Workshop on Human-Centered AI for SE Logo" />
+                    <div
+                        class="mt-1 ml-3 text-xl font-black tracking-tight text-gray-100 uppercase transition-colors group-hover:text-gray-400/60">
+                        HumanAISE: The 2nd Workshop on Human-Centered AI for SE</div>
+                </a>
+                <button class="rounded-lg md:hidden focus:outline-none focus:shadow-outline" @click="open = !open" role="navigation" aria-expanded="false" aria-label="Main" aria-controls="menuItems">
+                    <svg fill="currentColor" viewBox="0 0 20 20" class="w-6 h-6">
+                        <path x-show="!open" fill-rule="evenodd"
+                            d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM9 15a1 1 0 011-1h6a1 1 0 110 2h-6a1 1 0 01-1-1z"
+                            clip-rule="evenodd"></path>
+                        <path x-show="open" fill-rule="evenodd"
+                            d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                            clip-rule="evenodd"></path>
+                    </svg>
+                </button>
+            </div>
+            <nav :class="{'flex': open, 'hidden': !open}"
+                class="flex-col flex-grow hidden pb-4 md:pb-0 md:flex md:justify-end md:flex-row">
+                
+                
+                <a class="px-4 py-2 mt-2 text-sm font-semibold rounded-lg md:mt-0 md:ml-4 hover:text-white focus:text-white hover:bg-primary-600 focus:bg-primary-700 focus:outline-none focus:shadow-outline"
+                    href="https://humanai4se.github.io/" title="Home">
+                    Home
+                </a>
+                
+                
+                
+                <!-- <a class="px-4 py-2 mt-2 text-sm font-semibold rounded-lg md:mt-0 md:ml-4 hover:text-white focus:text-white hover:bg-primary-600 focus:bg-primary-700 focus:outline-none focus:shadow-outline"
+                    href="https://humanai4se.github.io/posts/" title="Human AISE Workshop Posts">
+                    Human AISE Workshop Posts
+                </a> -->
+                
+                
+                
+                <button id="theme-toggle" type="button"
+                        class="p-2 text-sm text-gray-500 rounded-lg md: dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 md:ml-2 max-w-5 xs:hidden">
+                    <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z">
+                        </path>
+                    </svg>
+                    <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
+                        aria-label="Dark or Light Mode" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
+                            fill-rule="evenodd" clip-rule="evenodd"></path>
+                    </svg>
+                </button>
+                
+            </nav>
+        </div>
+    </div>
+    
+<main>
+    
+    <div class="bg-gray-200 dark:bg-gray-900">
+      <div class="max-w-screen-xl px-4 py-8 mx-auto">
+        <div class="grid items-center gap-8 lg:gap-12 lg:grid-cols-12">
+    
+          <!-- Left Section -->
+          <div class="col-span-6 text-center lg:text-left">
+            <h1 class="mb-2 text-4xl font-extrabold leading-none tracking-tight text-gray-900 md:text-5xl xl:text-6xl dark:text-white">
+              HumanAISE: The 2nd Workshop on Human-Centered AI for Software Engineering
+            </h1>
+    
+            <h2 class="pb-2 text-3xl font-light text-gray-800 dark:text-gray-300 md:text-4xl">
+              The Era of AI Where SE Meets Human Insight
+            </h2>
+    
+            <p class="max-w-xl mx-auto mb-6 font-normal text-gray-900 lg:mx-0 md:text-lg xl:text-xl dark:text-gray-50">
+              Co-located with FSE'26 in Montreal, Canada
+            </p>
+            <p class="max-w-xl mx-auto mb-6 font-normal text-gray-900 lg:mx-0 md:text-lg xl:text-xl dark:text-gray-50">
+              July 5, 2026
+            </p>
+          </div>
+    
+          <!-- Right Section — Simplified Image -->
+          <div class="col-span-6 flex justify-center">
+            <img 
+              src="/archive/2026/images/pages/programmer_aura.webp"
+              alt="Programmer Aura"
+              class="w-full max-w-md rounded-lg"
+            />
+          </div>
+    
+        </div>
+      </div>
+    </div>
+
+    <div class="relative my-4">
+        <div class="lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
+            <div class="relative sm:py-8 lg:py-0">
+                <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
+                    <div class="absolute inset-y-0 w-full bg-gray-50 dark:bg-gray-900/10 right-1/2 rounded-r-3xl lg:right-72"></div>
+                        <svg class="absolute -ml-3 top-8 left-1/2 lg:-right-8 lg:left-auto lg:top-12" width="404" height="392" fill="none" viewBox="0 0 404 392" loading="lazy">
+                            <defs>
+                                <pattern id="02f20b47-fd69-4224-a62a-4c9de5c763f7" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                                    <rect x="0" y="0" width="4" height="4" class="text-gray-200 dark:text-gray-900/60" fill="currentcolor"></rect>
+                                </pattern>
+                            </defs>
+                            <rect width="404" height="392" fill="url(#02f20b47-fd69-4224-a62a-4c9de5c763f7)"></rect>
+                        </svg>
+                    </div>
+                <div class="relative w-full h-auto px-4 py-6 mx-auto sm:max-w-3xl sm:px-6 lg:px-0 lg:py-20">
+                    <div class="overflow-hidden shadow-xl rounded-2xl">
+                        <img src="/archive/2026/images/pages/organizing_committee_2026.webp" width="4322" height="3804" class="w-full h-auto" alt="P1" loading="lazy" />
+                    </div>
+                </div>
+            </div>
+            <div class="relative max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 lg:px-0">
+                <div class="md:pt-12 sm:pt-6 lg:pt-20">
+                    <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
+                        Organizing Committee
+                    </h2>
+                    <div class="mt-6 text-gray-900 dark:text-white">
+                        <div class="mt-6 space-y-6 text-gray-900 dark:text-white">
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Yu Huang, Vanderbilt University, USA: <a href='https://yuhuang-lab.github.io/' class='text-primary-400 dark:text-primary-100'>yuhuang-lab.github.io</a> (<a href='mailto:yu.huang@vanderbilt.edu' class='text-primary-400 dark:text-primary-100'>yu.huang@vanderbilt.edu</a>)
+                            </p>
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Daye Nam, University of California, Irvine , USA: <a href='https://dayenam.com/' class='text-primary-400 dark:text-primary-100'>dayenam.com</a> (<a href='mailto:daye.nam@uci.edu' class='text-primary-400 dark:text-primary-100'>daye.nam@uci.edu</a>)
+                            </p>
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Zhou Yang, University of Alberta, Canada: <a href='https://apps.ualberta.ca/directory/person/zy25' class='text-primary-400 dark:text-primary-100'>apps.ualberta.ca/directory/person/zy25</a> (<a href='mailto:zy25@ualberta.ca' class='text-primary-400 dark:text-primary-100'>zy25@ualberta.ca</a>)
+                            </p>
+                            
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Alberto Bacchelli, University of Zurich, Switzerland: <a href='https://sback.it/' class='text-primary-400 dark:text-primary-100'>sback.it/</a> (<a href='mailto:bacchelli@ifi.uzh.ch' class='text-primary-400 dark:text-primary-100'>bacchelli@ifi.uzh.ch</a>)
+                            </p>
+
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Kelly Blincoe, University of Auckland, New Zealand: <a href='https://kblincoe.github.io/' class='text-primary-400 dark:text-primary-100'>kblincoe.github.io/</a> (<a href='mailto:k.blincoe@auckland.ac.nz' class='text-primary-400 dark:text-primary-100'>k.blincoe@auckland.ac.nz</a>)
+                            </p>
+
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Tom Zimmermann, University of California, Irvine, USA: <a href='https://thomas-zimmermann.com/' class='text-primary-400 dark:text-primary-100'>thomas-zimmermann.com/</a> (<a href='mailto:tzimmer@uci.edu' class='text-primary-400 dark:text-primary-100'>tzimmer@uci.edu</a>)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="relative my-4 overflow-hidden">
+        <div class="lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-1 lg:items-start lg:gap-24 lg:px-8">
+            <div class="relative sm:py-8 lg:py-0">
+                <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
+                    <div class="absolute inset-y-0 w-full bg-gray-50 dark:bg-gray-900/10 right-1/2 rounded-r-3xl lg:right-72"></div>     
+                        <img src="/archive/2026/images/pixel-starfield.svg" width="1000" height="700" alt="" aria-hidden="true" loading="lazy" />
+                </div>
+                
+            </div>
+            <!--<div class="relative max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 lg:px-0">-->
+            <div class="relative max-w-4xl px-4 mx-auto sm:max-w-5xl sm:px-6 lg:px-0">
+                <div class="md:pt-12 sm:pt-6 lg:pt-20">
+                    <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
+                        Steering Committee
+                    </h2>
+                    <div class="mt-6 text-gray-900 dark:text-white">
+                        <div class="mt-6 space-y-6 text-gray-900 dark:text-white">
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Yu Huang, Vanderbilt University, USA: <a href='https://yuhuang-lab.github.io/' class='text-primary-400 dark:text-primary-100'>yuhuang-lab.github.io</a> (<a href='mailto:yu.huang@vanderbilt.edu' class='text-primary-400 dark:text-primary-100'>yu.huang@vanderbilt.edu</a>)
+                            </p>
+                           <p class="text-lg text-gray-900 dark:text-white">
+                                Tom Zimmermann, University of California, Irvine, USA: <a href='https://thomas-zimmermann.com/' class='text-primary-400 dark:text-primary-100'>thomas-zimmermann.com/</a> (<a href='mailto:tzimmer@uci.edu' class='text-primary-400 dark:text-primary-100'>tzimmer@uci.edu</a>)
+                            </p>
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Daniel Russo, Aalborg University, Denmark: <a href='https://www.danielrusso.org/' class='text-primary-400 dark:text-primary-100'>danielrusso.org</a> (<a href='mailto:daniel.russo@cs.aau.dk' class='text-primary-400 dark:text-primary-100'>daniel.russo@cs.aau.dk</a>)
+                            </p>
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Tianyi Zhang, Purdue University, USA: <a href='https://tianyi-zhang.github.io/' class='text-primary-400 dark:text-primary-100'>tianyi-zhang.github.io</a> (<a href='mailto:tianyi@purdue.edu' class='text-primary-400 dark:text-primary-100'>tianyi@purdue.edu</a>)
+                            </p>
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                David Lo, Singapore Management University, Singapore: <a href='http://www.mysmu.edu/faculty/davidlo/' class='text-primary-400 dark:text-primary-100'>www.mysmu.edu/faculty/davidlo</a> (<a href='mailto:davidlo@smu.edu.sg' class='text-primary-400 dark:text-primary-100'>davidlo@smu.edu.sg</a>)
+                            </p>
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                John Grundy, Monash University, Australia: <a href='https://sites.google.com/site/johncgrundy' class='text-primary-400 dark:text-primary-100'>sites.google.com/site/johncgrundy</a> (<a href='mailto:john.grundy@monash.edu' class='text-primary-400 dark:text-primary-100'>john.grundy@monash.edu</a>)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="overflow-hidden sm:pt-6 lg:relative">
+            <div class="max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 lg:grid lg:max-w-7xl lg:grid-cols-2 lg:gap-12 lg:px-8">
+                <div>
+                    <div class="md:mt-8">
+                        <div class="mt-6 sm:max-w-xl">
+                            <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white sm:text-4xl md:mt-16">
+                                Keynote by Chris Parnin
+                            </h2>
+
+                            <h3 class="text-xl font-medium tracking-tight text-gray-500 dark:text-gray-400 mt-2">
+                                Principal Researcher at Microsoft
+                            </h3>
+                            <h2 class="text-3xl font-extrabold tracking-tight text-gray-700 dark:text-white sm:text-4xl md:mt-16">
+                                Same Brain, Superpowers: Programming in the Age of AI
+                            </h2>
+                            
+                        </div>
+                        <div class="space-y-6 mt-6">
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Software developers today can move faster than ever before. A single engineer can now prototype systems that would have required a small team just a few years ago. But the brain doing that work is the same one we studied a decade ago.
+                            </p>
+    
+                            <p class="text-lg text-gray-900 dark:text-white">
+                            Back then, we measured the cognitive state of programmers with EEG, fMRI, and eye-tracking devices. What we found was not superhuman productivity but something more fragile: debilitating stress in interviews so acute that developers couldn't access knowledge they actually had, code that overwhelms working memory before the programmer realizes it, and fatigue that degrades error detection while leaving confidence intact. Today, large language models have simultaneously disrupted software development and supercharged the individual developer. <b>Teams building AI-powered products have been pushed out of their comfort zones</b>—standard assumptions about testing, evaluation, and quality assurance no longer hold when software behavior is probabilistic and the input space is infinite. And yet: individual developers now move at a pace that once required entire teams.
+                            </p>
+    
+                            <p class="text-lg text-gray-900 dark:text-white">
+                            Both are true at the same time. And both come with a cost. Building AI-powered software means living with new uncertainty: every test is effectively a flaky test, prompt engineering becomes fragile trial and error, agents loop and confidently announce they're done when they aren't. Early reports suggest that developers immersed in AI-assisted work are experiencing a new kind of exhaustion—one familiar to anyone who studies programmer cognition. <b>The AI runs ahead. The brain is the same one we had yesterday.</b>
+                                
+                            </p>
+                            <p class="text-lg text-gray-900 dark:text-white">
+                            <b>Four problems remain unsolved.</b> How do you evaluate software whose behavior is probabilistic? How do you calibrate trust in a system that is sometimes right for the wrong reasons? How do you prevent the cognitive atrophy that comes from delegating too much for too long? And how do you recognize brain fry before it's already happened?
+                            
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- RIGHT COLUMN (IMAGE + DECORATION) -->
+                <div class="relative mt-10 sm:mt-12 lg:mt-0">
+                    
+                    <!-- Decorative background, positioned behind -->
+                <div class="absolute inset-0 -z-10">
+                    <div class="absolute inset-y-0 left-1/2 w-screen rounded-l-3xl bg-gray-50 dark:bg-gray-900/10"></div>
+                    
+                    <svg class="absolute top-8 right-1/2 sm:right-auto sm:left-0"
+                    width="404" height="392" fill="none" viewBox="0 0 404 392" loading="lazy">
+                    <defs>
+                        <pattern id="pattern-bg" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                            <rect x="0" y="0" width="4" height="4"
+                            class="text-gray-200 dark:text-gray-900/60"
+                            fill="currentColor"></rect>
+                        </pattern>
+                    </defs>
+                    <rect width="404" height="392" fill="url(#pattern-bg)"></rect>
+                </svg>
+            </div>
+            
+                <!-- Speaker image -->
+                <img
+                src="/archive/2026/images/pages/parnin.png"
+                alt="Chris Parnin"
+                class="relative z-10 w-full max-w-md lg:max-w-lg h-auto rounded-lg shadow-xl object-cover mx-auto"
+                loading="lazy"
+                />
+
+                <!-- Speaker bio -->
+                <div class="space-y-4 relative z-10 mt-6 max-w-md lg:max-w-lg mx-auto text-base text-gray-700 dark:text-gray-300">
+                    <p><strong>Bio:</strong> Dr. Chris Parnin's research spans developer productivity, cognition and learning, and automated infrastructure. He has published 100 papers, received five SIGSOFT Distinguished Paper Awards, a 10-Year Impact Paper Award, a Google Faculty Award, and an NSF CAREER Award. His work has been featured in hundreds of international news articles, magazines, and frequently discussed in industry forums. 
+                    </p>
+
+                    <p style="margin-top: 1rem;">Currently, Dr. Parnin leads research efforts at Microsoft focused on building and evaluating Copilots for Visual Studio and the Office Suite. His experience also includes serving as a tenured professor at NC State University, contributing to Microsoft Research's Human Interactions in Programming group, conducting field studies with ABB Research, and over a decade of professional programming in the defense industry.
+                    </p>
+
+                    <p style="margin-top: 1rem;">Dr. Parnin has collaborated with industry partners to bridge research and practice, including developing mentorship programs for Stack Overflow, creating anxiety-reducing features for CoderPad, and advancing equitable hiring solutions with Byteboard. He also co-organized five Continuous Deployment Summits, hosted by leading companies such as Facebook, Netflix, Google, Microsoft, and Twitter. These summits fostered collaboration and innovation in continuous deployment practices, resulting in impactful publications and educational resources for students and professionals.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="overflow-hidden sm:pt-6">
+        <div class="px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 xl:gap-16 items-center">
+                <!-- Text content on the left -->
+                <div class="md:mt-8">
+                    <div class="mt-6">
+                        <h2
+                            class="text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white sm:text-4xl md:mt-16">
+                            Our Mission
+                        </h2>
+                        <div class="space-y-6 mt-6">
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Our mission is to foster a human-centered approach to AI in software engineering, creating
+                                tools and methods that enhance, rather than replace, human creativity and decision-making.
+                                We are dedicated to advancing AI that aligns with human values, builds trust, and integrates
+                                seamlessly into developers' workflows.
+                            </p>
+    
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Through collaboration among leading researchers, industry experts, and practitioners, we aim
+                                to explore how AI can support software engineers in a way that respects transparency,
+                                fairness, and ethical standards. Our focus is on developing AI techniques that not only
+                                improve productivity but also uphold the integrity of human involvement.
+                            </p>
+    
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                Our workshop is a platform for innovative discussions, where participants can share
+                                insights, address challenges, and envision AI advancements that place humans at the heart of
+                                software engineering. Together, we strive to shape a future where AI and human expertise
+                                work hand in hand to build responsible, effective SE practices.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Image on the right -->
+                <div class="flex justify-center lg:justify-end mt-8 lg:mt-0">
+                    <div class="relative">
+                        <!-- Optional: Add background decoration -->
+                        <div
+                            class="hidden lg:block absolute inset-0 bg-gray-50 dark:bg-gray-900/10 rounded-3xl transform translate-x-8 translate-y-8 -z-10">
+                        </div>
+                        <img src="/archive/2026/images/pages/mission.webp" alt="Our Mission"
+                            class="w-full max-w-sm lg:max-w-sm xl:max-w-sm rounded-lg shadow-xl" loading="lazy" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="relative my-4">
+        <div class="lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
+            <div class="relative sm:py-8 lg:py-0">
+                <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
+                    <div class="absolute inset-y-0 w-full bg-gray-50 dark:bg-gray-900/10 right-1/2 rounded-r-3xl lg:right-72"></div>
+                    <svg class="absolute -ml-3 top-8 left-1/2 lg:-right-8 lg:left-auto lg:top-12" width="404" height="392" fill="none" viewBox="0 0 404 392" loading="lazy">
+                        <defs>
+                            <pattern id="02f20b47-fd69-4224-a62a-4c9de5c763f7" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+                                <rect x="0" y="0" width="4" height="4" class="text-gray-200 dark:text-gray-900/60" fill="currentcolor"></rect>
+                            </pattern>
+                        </defs>
+                        <rect width="404" height="392" fill="url(#02f20b47-fd69-4224-a62a-4c9de5c763f7)"></rect>
+                    </svg>
+                </div>
+                <div class="relative w-half h-auto px-4 py-4 mx-auto sm:max-w-md sm:px-6 lg:px-0 lg:py-20">
+                    <div class="overflow-hidden shadow-xl rounded-2xl">
+                        
+                        
+                        <img
+                              src="/archive/2026/images/pages/call_for_papers.webp"
+                              class="mx-auto h-auto w-xs sm:w-xs lg:w-xs"
+                              alt="Call for Papers"
+                              loading="lazy"
+                            />
+                        
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="relative max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 lg:px-0">
+                <div class="md:pt-12 sm:pt-6 lg:pt-20">
+                    <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
+                        Call for Papers
+                    </h2>
+                    <div class="mt-6 text-gray-900 dark:text-white">
+                        <div class="mt-6 space-y-6 text-gray-900 dark:text-white">
+                            
+                            <p class="text-lg text-gray-900 dark:text-white">
+                                We are pleased to announce the Call for Papers for the 2nd Workshop on Human-Centered AI for Software Engineering (HumanAISE 2026), a platform for researchers and practitioners to present groundbreaking ideas in integrating human-centered AI into SE practices. Topics include explainable AI, ethical considerations, human-AI collaboration, and much more. Submissions will undergo a rigorous review process, and accepted papers will be published in the ACM Digital Library. Please see below for details on submission types, guidelines, and deadlines.
+                            </p>
+                            
+                        </div>
+                        <div class="mt-6 text-gray-900 dark:text-white">
+                            
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="relative my-4">
+        <div class="lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
+            
+            <div class="relative sm:py-8 lg:py-0">
+                <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
+                    Call for Papers: HumanAISE 2026
+                </h2>
+                <p class="mt-6 text-lg text-gray-900 dark:text-white">
+                    The <strong>2nd Workshop on Human-Centered AI for Software Engineering (HumanAISE 2026)</strong> invites submissions to explore how AI can enhance human capabilities while respecting workflows, building trust, and ensuring fairness in software engineering.
+                </p>
+                <p class="mt-4 text-lg text-gray-900 dark:text-white">
+                    Topics of interest include, but are not limited to:
+                </p>
+                <ul class="list-disc pl-6 text-gray-900 dark:text-white">
+                    <li><strong>Knowledge Transfer and Human-Guided AI for SE</strong>: Exploring how AI learns from human expertise and empowers developers with insights.</li>
+                    <li><strong>Human-AI Interaction and Collaboration for SE</strong>: Developing models, workflows, and interfaces to enhance collaboration between developers and AI.</li>
+                    <li><strong>Explainable AI for SE</strong>: Improving AI transparency and interpretability for software engineers.</li>
+                    <li><strong>Ethics, Fairness, and Bias in AI-driven models for SE</strong>: Addressing biases in AI-driven tools and promoting ethical practices in SE.</li>
+                    <li><strong>SE Training Education with AI</strong>: Leveraging AI-driven tools to enhance SE learning and education.</li>
+                    <li><strong>SE Practices for AI</strong>: Enhancing the development and maintenance processes of AI systems.</li>
+                    <li><strong>Evaluation of Human-AI Systems in SE</strong>: Designing evaluation methods to assess the long-term impact of Human-AI systems.</li>
+                </ul>
+            </div>
+
+            
+            <div class="relative max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 lg:px-0">
+                <h3 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-3xl">
+                    Submission Guidelines
+                </h3>
+                <p class="mt-4 text-lg text-gray-900 dark:text-white">
+                    We welcome three types of submissions:
+                </p>
+                <ul class="list-disc pl-6 mt-4 text-gray-900 dark:text-white">
+                    <li><strong>Full Papers</strong>: Up to 8 pages, plus 2 additional pages for references, presenting completed research with significant findings.</li>
+                    <li><strong>Short Papers</strong>: Up to 4 pages, plus 1 additional page for references, highlighting early-stage or ongoing research with innovative ideas.</li>
+                    <li><strong>Position Papers</strong>: Up to 2 pages, including references, proposing bold, high-risk, high-reward ideas.</li>
+                    <li class="special_announcements"><strong>(new) Extended Abstracts</strong>: Limited to 5 pages or less, free of Article Processing Charges (APC).</li>
+
+                </ul>                
+                <p class="mt-4 text-gray-900 dark:text-white">
+                Submission Link: <a href="https://humanaise2026.hotcrp.com/" target="_blank" style="color: blue; text-decoration: underline;">https://humanaise2026.hotcrp.com/</a>. Submissions must adhere to the <strong>FSE 2026 two-column industry track format</strong>. Detailed formatting guidelines can be found at the <a href="https://conf.researchr.org/track/fse-2026/fse-2026-how-to-submit" target="_blank" style="color: blue; text-decoration: underline;">FSE 2026 - How to Submit</a> page. Submissions must include references within the page limits and will undergo a <strong>double-blind review</strong> process by at least three program committee members.
+                </p>                                                                     
+                <p class="mt-4 text-gray-900 dark:text-white">
+                    Accepted papers will be published in the <strong>ACM Digital Library</strong> as part of the <strong>FSE 2026 companion proceedings</strong>. Authors must ensure their submissions comply with ACM formatting guidelines. At least one author of each accepted paper must register and present at the workshop.
+                </p>
+                <p class="mt-4 text-gray-900 dark:text-white">
+                    <strong>Key Deadlines:</strong>
+                    <ul class="list-disc pl-6 mt-2">
+                        <li><strong>Submission Deadline:</strong>Thursday, February 12, 2026</li>
+                        <li><strong>Notification of Acceptance:</strong>Thursday, March 19, 2026</li>
+                        <li class="special_announcements"><strong>Camera Ready:</strong>Thursday, April 9, 2026 AoE</li>
+                    </ul>
+
+                    <!--
+                    <ul class="list-disc pl-6 mt-2">
+                        <li>Submission Deadline: <s>February 15, 2026 (AOE)</s> <strong>March 1, 2026 (AOE)</strong></li>
+                        <li>Notification of Acceptance: April 17, 2026</li>
+                        <li>Camera-Ready Deadline: April 24, 2026</li>
+                        <li>Workshop Date: June 27, 2026</li>
+                    </ul>
+                    -->
+                </p>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <!--
+    <div class="relative mt-32 mb-16">
+        <div class="lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
+        
+        <div class="relative sm:py-8 lg:py-0">
+            <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
+            Special Journal Issue
+            </h2>
+            <p class="mt-6 text-lg text-gray-900 dark:text-white">
+            We are excited to partner with 
+            <strong>Empirical Software Engineering (EMSE)</strong> for a special issue on 
+            <strong>Human-Centered AI for Software Engineering (HumanAISE)</strong>. This issue focuses on using AI to 
+            enhance developer creativity and decision-making, while bridging advanced research with real-world practice.
+            </p>
+            <p class="mt-4 text-lg text-gray-900 dark:text-white">
+            We invite concise contributions that examine socio-technical aspects of AI integration, 
+            innovative techniques for human-centric SE, and strategies for building ethical, trustworthy solutions.
+            </p>
+            <p class="mt-4 text-lg text-gray-900 dark:text-white">
+            Editors: Yu Huang, Tianyi Zhang, John Grundy, David Lo, Daniel Russo, and Thomas Zimmermann. 
+            Authors of selected papers will be invited to submit extended versions. Submissions are due 
+            <strong>December 10, 2026</strong>. For details, visit the 
+            <a 
+                href="https://emsejournal.github.io/special_issues/2026_SI_HumanAISE.html" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="text-primary-400 dark:text-primary-100"
+            >
+                EMSE Special Issue page
+            </a>.
+            </p>
+        </div>
+    
+        
+        
+        <div class="relative max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 lg:px-0">
+            <div class="mt-12 space-y-6 text-gray-900 dark:text-white">
+            <img
+                src="/archive/2026/images/pages/EMSE.png"
+                alt="EMSE Journal Special Issue"
+                class="max-w-sm h-auto rounded-lg shadow-xl mx-auto"
+                loading="lazy"
+            />
+            </div>
+        </div>
+        </div>
+    </div>
+
+-->
+    
+    <div class="relative mt-12 overflow-hidden">
+        <img
+            class="absolute inset-0 z-0 h-full w-full object-cover"
+            src="/archive/2026/images/pixel-starfield.svg"
+            aria-hidden="true"
+            alt=""
+        />
+        <!-- <div class="lg:mx-auto lg:max-w-7xl lg:px-8"> -->
+        <div class="relative z-10 lg:mx-auto lg:max-w-7xl lg:px-8">
+            <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
+                Program Committee
+            </h2>
+            <p class="mt-6 text-base text-gray-900 dark:text-white">
+                We are honored to have the following experts serve on our Program Committee:
+            </p>
+
+            <div class="mt-6 text-base text-gray-900 dark:text-white leading-7 space-y-5">
+                <!-- INSERT_CONTENT_HERE -->
+
+                <p>
+                <b>Yintong Huo</b>, Singapore Management University;
+                </p>
+    
+
+                <p>
+                <b>Kang Hong Jin</b>, University of Sydney;
+                </p>
+    
+
+                <p>
+                <b>Neil Ernst</b>, University of Victoria;
+                </p>
+    
+
+                <p>
+                <b>Bianca Trinkenreich</b>, Colorado State University;
+                </p>
+    
+
+                <p>
+                <b>Jin Guo</b>, McGill University;
+                </p>
+    
+
+                <p>
+                <b>Toby Li</b>, Notre Dame University;
+                </p>
+    
+
+                <p>
+                <b>Brittany Johnson-Matthews</b>, George Mason University;
+                </p>
+    
+
+                <p>
+                <b>Ting Zhang</b>, Monash University;
+                </p>
+    
+
+                <p>
+                <b>Sebastian Baltes</b>, Heidelberg University;
+                </p>
+    
+
+                <p>
+                <b>Sarah D'Angelo</b>, Google;
+                </p>
+    
+
+                <p>
+                <b>Igor Steinmacher</b>, Northern Arizona University;
+                </p>
+    
+
+                <p>
+                <b>Kevin Moran</b>, University of Central Florida;
+                </p>
+    
+
+                <p>
+                <b>Chenglong Wang</b>, Microsoft Research;
+                </p>
+    
+
+                <p>
+                <b>Miryung Kim</b>, UCLA;
+                </p>
+    
+
+                <p>
+                <b>Yangruibo (Robin) Ding</b>, Amazon;
+                </p>
+    
+
+                <p>
+                <b>Nimmi Weeraddana</b>, University of Calgary;
+                </p>
+    
+
+                <p>
+                <b>Ronnie de Souza Santos</b>, University of Calgary;
+                </p>
+    
+
+                <p>
+                <b>Majeed Kazemitabaar</b>, University of Alberta, Alberta Machine Intelligence Institute;
+                </p>
+    
+
+                <p>
+                <b>Ze Shi Li</b>, University of Oklahoma;
+                </p>
+    
+
+                <p>
+                <b>Shaowei Wang</b>, University of Manitoba;
+                </p>
+    
+
+                <p>
+                <b>Yuan Tian</b>, Queen's University;
+                </p>
+    
+
+                <p>
+                <b>Silvia Abrahão</b>, Universitat Politècnica de València;
+                </p>
+    
+
+                <p>
+                <b>Victoria Jackson</b>, University of Southhampton;
+                </p>
+    
+
+                <p>
+                <b>Fabio Calefato</b>, University of Bari;
+                </p>
+    
+
+                <p>
+                <b>Nathan Cassee</b>, University of Victoria;
+                </p>
+    
+
+                <p>
+                <b>Davide Rossi</b>, University of Bologna;
+                </p>
+    
+
+                <p>
+                <b>Zhenpeng Chen</b>, Tsinghua University;
+                </p>
+    
+
+                <p>
+                <b>Jieke Shi</b>, Singapore Management University;
+                </p>
+    
+
+                <p>
+                <b>Jiakun Liu</b>, Harbin Institute of Technology;
+                </p>
+    
+
+                <p>
+                <b>Ratnadira Widyasari</b>, University of Victoria;
+                </p>
+    
+
+                <p>
+                <b>Chao Peng</b>, Bytedance;
+                </p>
+    
+            </div>
+        </div>
+    </div>
+    
+    <div id="program-schedule" class="relative mt-12">
+        <div class="lg:mx-auto lg:max-w-7xl lg:px-8">
+            <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
+            HumanAISE 2026 Program
+            </h2>
+            
+            <!-- <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+            Friday, June 27 | Room VEGA
+            </p> -->
+        <div class="mt-6 overflow-x-auto">
+        <table class="min-w-full border border-gray-200 dark:border-gray-700 divide-y divide-gray-200 dark:divide-gray-700 table-auto">
+            <div class="mt-6 overflow-x-auto">
+                <table class="min-w-full border border-gray-200 dark:border-gray-700 divide-y divide-gray-200 dark:divide-gray-700 table-auto">
+                    <thead class="bg-gray-50 dark:bg-gray-800">
+                    <tr>
+                        <th class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-left text-sm font-semibold text-gray-600 dark:text-gray-300">
+                        Time
+                        </th>
+                        <th class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-left text-sm font-semibold text-gray-600 dark:text-gray-300">
+                        Activity
+                        </th>
+                    </tr>
+                    </thead>
+                    <tbody class="bg-white dark:bg-gray-900 divide-y divide-gray-200 dark:divide-gray-700">
+
+                    
+                    <tr class="even:bg-gray-50 dark:even:bg-gray-800">
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 align-top text-gray-900 dark:text-gray-100 whitespace-normal">
+                        9:00 am – 9:10 am
+                        </td>
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-gray-900 dark:text-gray-100 whitespace-normal">
+                        Opening
+                        </td>
+                    </tr>
+
+                    
+                    <tr class="even:bg-gray-50 dark:even:bg-gray-800">
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 align-top text-gray-900 dark:text-gray-100 whitespace-normal">
+                        9:10 am – 10:00 am
+                        </td>
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-gray-900 dark:text-gray-100 whitespace-normal">
+                        Keynote and Q&amp;A with Chris Parnin (Principal Researcher at Microsoft)
+                        </td>
+                    </tr>
+
+                    
+                    <tr class="even:bg-gray-50 dark:even:bg-gray-800">
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 align-top text-gray-900 dark:text-gray-100 whitespace-normal">
+                        10:00 am – 10:30 am
+                        </td>
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-gray-900 dark:text-gray-100 whitespace-normal">
+                        Networking &amp; Discussion
+                        </td>
+                    </tr>
+
+                    
+                    <tr class="even:bg-gray-50 dark:even:bg-gray-800">
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 align-top text-gray-900 dark:text-gray-100 whitespace-normal">
+                        10:30 am – 11:00 am
+                        </td>
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-gray-900 dark:text-gray-100 whitespace-normal">
+                        Morning Coffee Break
+                        </td>
+                    </tr>
+
+                    
+                    <tr class="even:bg-gray-50 dark:even:bg-gray-800">
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 align-top text-gray-900 dark:text-gray-100 whitespace-normal">
+                        11:00 am – 12:30 pm
+                        </td>
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-gray-900 dark:text-gray-100 whitespace-normal">
+                        <p class="font-medium">Session One: Human Trust, Reliance, and Control in AI-Assisted Software Engineering</p>
+                        
+                        <div class="mt-3 columns-2 gap-6">
+                            <ul class="list-disc list-inside space-y-1">
+                            <li>Keeping Humans in the Driver's Seat: A Conceptual Framework for GenAI and Competence Debt (7 min)</li>
+                            <li>Trust the AI, Doubt Yourself: The Hidden Effect of Urgency on Self-Confidence in Human-AI Interaction (7 min)</li>
+                            <li>Towards an Appropriate Level of Reliance on AI: A Preliminary Reliance-Control Framework for AI in Software Engineering (5 min)</li>
+                            <li>Configurable AI Coding Assistants: Designing For Developers Who Like to Be in Control (7 min)</li>
+                            </ul>
+                        </div>
+
+                        <p class="mt-4 italic">Discussion &amp; Exercise (60 min)</p>
+                        </td>
+                    </tr>
+
+                    
+                    <tr class="even:bg-gray-50 dark:even:bg-gray-800">
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 align-top text-gray-900 dark:text-gray-100 whitespace-normal">
+                        12:30 pm – 14:00 pm
+                        </td>
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-gray-900 dark:text-gray-100 whitespace-normal">
+                        Lunch
+                        </td>
+                    </tr>
+
+                    
+                    <tr class="even:bg-gray-50 dark:even:bg-gray-800">
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 align-top text-gray-900 dark:text-gray-100 whitespace-normal">
+                        14:00 pm – 15:30 pm
+                        </td>
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-gray-900 dark:text-gray-100 whitespace-normal">
+                        <p class="font-medium">Session Two: Cognition and AI-Augmented Developer Workflows</p>
+                        
+                        <div class="mt-3 columns-2 gap-6">
+                            <ul class="list-disc list-inside space-y-1">
+                            <li>Stop the Retrieval Thrash: Brain-Guided Episodic Memory for Repository-Scale Coding Agents (5 min)</li>
+                            <li>Improving AI tools using measures of brain activity (5 min)</li>
+                            <li>The Role of LLMs in Collaborative Software Design (7 min)</li>
+                            <li>The Fast and Spurious: Developer Productivity with GenAI (7 min)</li>
+                            <li>Who Tells the Documentation Team? How AI Agents Disrupt Documentation Feedback Loops (5 min)</li>
+                            </ul>
+                        </div>
+
+                        <p class="mt-4 italic">Discussion &amp; Exercise (55 min)</p>
+                        </td>
+                    </tr>
+
+                    
+                    <tr class="even:bg-gray-50 dark:even:bg-gray-800">
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 align-top text-gray-900 dark:text-gray-100 whitespace-normal">
+                        15:30 pm – 16:00 pm
+                        </td>
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-gray-900 dark:text-gray-100 whitespace-normal">
+                        Afternoon Coffee Break
+                        </td>
+                    </tr>
+
+                    
+                    <tr class="even:bg-gray-50 dark:even:bg-gray-800">
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 align-top text-gray-900 dark:text-gray-100 whitespace-normal">
+                        16:00 pm – 17:30 pm
+                        </td>
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-gray-900 dark:text-gray-100 whitespace-normal">
+                        <p class="font-medium">Session Three: Fairness, Ethics, and Social Dimensions of AI in Software Engineering</p>
+                        
+                        <div class="mt-3 columns-2 gap-6">
+                            <ul class="list-disc list-inside space-y-1">
+                            <li>Fairness Across Fields: Comparing Software Engineering and Human Sciences Perspectives (7 min)</li>
+                            <li>A Systematic Review of Bias Detection and Dataset Improvement Methods for Fair AI Systems (7 min)</li>
+                            <li>Shh! Don't Tell Them I Use GenAI: Exploring How Participants Use Generative AI in Hackathons (7 min)</li>
+                            </ul>
+                        </div>
+
+                        <p class="mt-4 italic">Discussion &amp; Exercise (65 min)</p>
+                        </td>
+                    </tr>
+
+                    
+                    <tr class="even:bg-gray-50 dark:even:bg-gray-800">
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 align-top text-gray-900 dark:text-gray-100 whitespace-normal">
+                        17:30 pm – 18:00 pm
+                        </td>
+                        <td class="border border-gray-200 dark:border-gray-700 px-8 py-6 text-gray-900 dark:text-gray-100 whitespace-normal">
+                        Discussion &amp; Closing
+                        </td>
+                    </tr>
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <div class="relative mt-12">
+        <div class="lg:mx-auto lg:max-w-7xl lg:px-8">
+            <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
+                Web Chair &amp; Publicity Chair
+            </h2>
+            <p class="mt-6 text-base text-gray-900 dark:text-white">
+                Responsible for overseeing the workshop’s online presence and external outreach:
+            </p>
+
+            <div class="mt-6 text-base text-gray-900 dark:text-white leading-7 space-y-5">
+                <p>
+                Zach Karas (Web Chair &amp; Publicity Chair), Ph.D. Student at Vanderbilt University, USA &mdash;
+                <a
+                    href="https://zachkaras.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-primary-400 dark:text-primary-100"
+                >
+                    zachkaras.com
+                </a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="relative mt-12">
+        <div class="px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+                <!-- Text content on the left -->
+                <div class="prose prose-lg max-w-none">
+                    <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
+                        Past HumanAISE Workshops
+                    </h2>
+                    <ul class="list-disc pl-5">
+                        <li>
+                            <a href="/archive/2025/"
+                                class="text-indigo-600 hover:text-indigo-400 dark:text-indigo-300 dark:hover:text-indigo-200 underline">
+                                2025 Workshop
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Image on the right -->
+                <div class="flex justify-center lg:justify-end">
+                    <img src="/archive/2026/images/pages/programmer_development.webp" alt="Programmer Development"
+                        class="w-full max-w-lg rounded-lg" />
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!--<div class="w-full overflow-hidden">
+  <img src="/images/montreal-skyline.svg" class="w-full h-24 object-cover" alt="">
+</div>
+-->
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+<script src="/js/darkmode.js" defer></script>
+<footer class="relative bg-gray-900 pt-24">
+
+    <div class="max-w-md px-4 py-12 mx-auto overflow-hidden sm:max-w-3xl sm:px-6 lg:max-w-7xl lg:px-8">
+        <nav class="flex flex-wrap justify-center -mx-5 -my-2" aria-label="Footer">
+            
+            <!-- <div class="px-5 py-2">
+                <a href="https://humanai4se.github.io/about/" class="text-base text-gray-400 hover:text-gray-300">About</a>
+            </div>
+            
+            <div class="px-5 py-2">
+                <a href="https://humanai4se.github.io/categories/blog/" class="text-base text-gray-400 hover:text-gray-300">Blog</a>
+            </div>
+            
+            <div class="px-5 py-2">
+                <a href="https://humanai4se.github.io/categories/news/" class="text-base text-gray-400 hover:text-gray-300">News</a>
+            </div>
+            
+            <div class="px-5 py-2">
+                <a href="https://humanai4se.github.io/prose/" class="text-base text-gray-400 hover:text-gray-300">Prose</a>
+            </div> -->
+            
+            <div class="px-5 py-2">
+                <a href="https://humanai4se.github.io/contact/" class="text-base text-gray-400 hover:text-gray-300">Contact</a>
+            </div>
+
+            <div class="px-5 py-2">
+                <a href="/archive/" class="text-base text-gray-400 hover:text-gray-300">Archive</a>
+            
+        </nav>
+        <div class="flex justify-center mt-8 space-x-6">
+            <a href="https://x.com/HumanAISE" class="text-gray-400 hover:text-gray-300" target="_blank" rel="noopener noreferrer">
+                <span class="sr-only">Twitter / X</span>
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+            </a>
+        </div>
+        <p class="mt-8 text-base text-center text-gray-400">&copy; 2026
+            The 2nd Workshop on Human-Centered AI for SE. All rights
+            reserved.</p>
+        <p class="mt-2 text-base text-center text-gray-400">Created by <a
+               href="https://zachkaras.com/" class="hover:underline hover:text-primary-600">Zach Karas</span></a>, Ph.D. Student in CS at Vanderbilt University.
+        </p>
+    </div>
+</footer>
+</body>
+
+</html>
