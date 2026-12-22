@@ -59,6 +59,87 @@
     li.special_announcements {
         color: #dc2626 !important;
     }   
+
+    /* Top hero banner: illustration background with a dark gradient so the white title text stays readable */
+    .hero-banner {
+        position: relative;
+        background-color: #111827;
+        background-image: url('/images/banner.jpeg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    .hero-banner::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(17, 24, 39, 0.65);
+    }
+    .hero-banner > * {
+        position: relative;
+    }
+    .hero-banner .hero-banner-inner {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+    .hero-banner h1,
+    .hero-banner h2,
+    .hero-banner p {
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+    }
+    @media (min-width: 1024px) {
+        .hero-banner::before {
+            background: linear-gradient(90deg, rgba(17, 24, 39, 0.88) 0%, rgba(17, 24, 39, 0.65) 45%, rgba(17, 24, 39, 0.1) 100%);
+        }
+        .hero-banner .hero-banner-inner {
+            min-height: 480px;
+            display: flex;
+            align-items: center;
+        }
+        .hero-banner .hero-banner-inner > .grid {
+            width: 100%;
+        }
+    }
+
+    /* Bit breezes: faint streams of 0s and 1s drawn by /js/bit-breeze.js.
+       Tune overall strength with opacity, and the hue with color. */
+    .bit-breeze {
+        position: absolute;
+        overflow: hidden;
+        pointer-events: none;
+        user-select: none;
+        color: #6366f1;
+        opacity: 0.16;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .dark .bit-breeze {
+        color: #a5b4fc;
+        opacity: 0.10;
+    }
+    .bit-breeze > svg {
+        display: block;
+    }
+    /* Fills its whole (positioned) section. */
+    .bit-breeze--fill {
+        inset: 0;
+        opacity: 0.12;
+    }
+    .dark .bit-breeze--fill {
+        opacity: 0.08;
+    }
+    /* Lighter streams for dark backgrounds such as the footer. */
+    .bit-breeze--on-dark,
+    .dark .bit-breeze--on-dark {
+        color: #a5b4fc;
+        opacity: 0.10;
+    }
+    /* A fixed-size patch with soft edges, used where the dot grids used to be. */
+    .bit-breeze--patch {
+        width: 460px;
+        height: 400px;
+        -webkit-mask-image: radial-gradient(ellipse at center, #000 40%, transparent 72%);
+        mask-image: radial-gradient(ellipse at center, #000 40%, transparent 72%);
+    }
 </style>
 
 
@@ -126,31 +207,30 @@
     
 <main>
     
-    <div class="bg-gray-200 dark:bg-gray-900">
-      <div class="max-w-screen-xl px-4 py-8 mx-auto">
+    <div class="hero-banner">
+      <div class="hero-banner-inner max-w-screen-xl px-4 mx-auto">
         <div class="grid items-center gap-8 lg:gap-12 lg:grid-cols-12">
     
           <!-- Left Section -->
           <div class="col-span-6 text-center lg:text-left">
-            <h1 class="mb-2 text-4xl font-extrabold leading-none tracking-tight text-gray-900 md:text-5xl xl:text-6xl dark:text-white">
+            <h1 class="mb-2 text-4xl font-extrabold leading-none tracking-tight text-white md:text-5xl xl:text-6xl">
               HumanAISE: The 3rd Workshop on Human-Centered AI for Software Engineering
             </h1>
     
-            <h2 class="pb-2 text-3xl font-light text-gray-800 dark:text-gray-300 md:text-4xl">
+            <h2 class="pb-2 text-3xl font-light text-gray-200 md:text-4xl">
               The Era of AI Where SE Meets Human Insight
             </h2>
     
-            <p class="max-w-xl mx-auto mb-6 font-normal text-gray-900 lg:mx-0 md:text-lg xl:text-xl dark:text-gray-50">
+            <p class="max-w-xl mx-auto mb-6 font-normal text-gray-100 lg:mx-0 md:text-lg xl:text-xl">
               Co-located with FSE'27 <!-- TODO: add city/country once announced -->
             </p>
-            <p class="max-w-xl mx-auto mb-6 font-normal text-gray-900 lg:mx-0 md:text-lg xl:text-xl dark:text-gray-50">
+            <p class="max-w-xl mx-auto mb-6 font-normal text-gray-100 lg:mx-0 md:text-lg xl:text-xl">
               Date TBA <!-- TODO: workshop date -->
             </p>
           </div>
     
-          <!-- Right Section — Simplified Image -->
+          <!-- Right Section: left empty so the banner illustration (set in .hero-banner CSS) shows through -->
           <div class="col-span-6 flex justify-center">
-            <!-- IMAGE SLOT: hero graphic (was programmer_aura.webp; suggested classes: w-full max-w-md rounded-lg) -->
           </div>
     
         </div>
@@ -162,14 +242,7 @@
             <div class="relative sm:py-8 lg:py-0">
                 <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
                     <div class="absolute inset-y-0 w-full bg-gray-50 dark:bg-gray-900/10 right-1/2 rounded-r-3xl lg:right-72"></div>
-                        <svg class="absolute -ml-3 top-8 left-1/2 lg:-right-8 lg:left-auto lg:top-12" width="404" height="392" fill="none" viewBox="0 0 404 392" loading="lazy">
-                            <defs>
-                                <pattern id="02f20b47-fd69-4224-a62a-4c9de5c763f7" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
-                                    <rect x="0" y="0" width="4" height="4" class="text-gray-200 dark:text-gray-900/60" fill="currentcolor"></rect>
-                                </pattern>
-                            </defs>
-                            <rect width="404" height="392" fill="url(#02f20b47-fd69-4224-a62a-4c9de5c763f7)"></rect>
-                        </svg>
+                        <div class="bit-breeze bit-breeze--patch -ml-3 top-8 left-1/2 lg:-right-8 lg:left-auto lg:top-12" data-streams="6" data-seed="11" aria-hidden="true"></div>
                     </div>
                 <div class="relative w-full h-auto px-4 py-6 mx-auto sm:max-w-3xl sm:px-6 lg:px-0 lg:py-20">
                     <div class="overflow-hidden shadow-xl rounded-2xl">
@@ -213,11 +286,11 @@
     </div>
 
     <div class="relative my-4 overflow-hidden">
-        <div class="lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-1 lg:items-start lg:gap-24 lg:px-8">
+        <div class="bit-breeze bit-breeze--fill" data-streams="5" data-seed="17" aria-hidden="true"></div>
+        <div class="relative lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-1 lg:items-start lg:gap-24 lg:px-8">
             <div class="relative sm:py-8 lg:py-0">
                 <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
                     <div class="absolute inset-y-0 w-full bg-gray-50 dark:bg-gray-900/10 right-1/2 rounded-r-3xl lg:right-72"></div>     
-                        <!-- IMAGE SLOT: steering committee background (was pixel-starfield.svg) -->
                 </div>
                 
             </div>
@@ -285,17 +358,7 @@
                 <div class="relative mt-10 sm:mt-12 lg:mt-0">
                     <div class="absolute inset-0 -z-10">
                         <div class="absolute inset-y-0 left-1/2 w-screen rounded-l-3xl bg-gray-50 dark:bg-gray-900/10"></div>
-                        <svg class="absolute top-8 right-1/2 sm:right-auto sm:left-0"
-                        width="404" height="392" fill="none" viewBox="0 0 404 392" loading="lazy">
-                        <defs>
-                            <pattern id="pattern-bg" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
-                                <rect x="0" y="0" width="4" height="4"
-                                class="text-gray-200 dark:text-gray-900/60"
-                                fill="currentColor"></rect>
-                            </pattern>
-                        </defs>
-                        <rect width="404" height="392" fill="url(#pattern-bg)"></rect>
-                        </svg>
+                        <div class="bit-breeze bit-breeze--patch top-8 right-1/2 sm:right-auto sm:left-0" data-streams="6" data-seed="5" aria-hidden="true"></div>
                     </div>
 
                     <img
@@ -315,8 +378,9 @@
     -->
 
 
-    <div class="overflow-hidden sm:pt-6">
-        <div class="px-4 sm:px-6 lg:px-8">
+    <div class="relative overflow-hidden sm:pt-6">
+        <div class="bit-breeze bit-breeze--patch" style="right: 0; top: 2rem;" data-streams="6" data-seed="63" aria-hidden="true"></div>
+        <div class="relative px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 xl:gap-16 items-center">
                 <!-- Text content on the left -->
                 <div class="md:mt-8">
@@ -369,14 +433,7 @@
             <div class="relative sm:py-8 lg:py-0">
                 <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
                     <div class="absolute inset-y-0 w-full bg-gray-50 dark:bg-gray-900/10 right-1/2 rounded-r-3xl lg:right-72"></div>
-                    <svg class="absolute -ml-3 top-8 left-1/2 lg:-right-8 lg:left-auto lg:top-12" width="404" height="392" fill="none" viewBox="0 0 404 392" loading="lazy">
-                        <defs>
-                            <pattern id="02f20b47-fd69-4224-a62a-4c9de5c763f7" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
-                                <rect x="0" y="0" width="4" height="4" class="text-gray-200 dark:text-gray-900/60" fill="currentcolor"></rect>
-                            </pattern>
-                        </defs>
-                        <rect width="404" height="392" fill="url(#02f20b47-fd69-4224-a62a-4c9de5c763f7)"></rect>
-                    </svg>
+                    <div class="bit-breeze bit-breeze--patch -ml-3 top-8 left-1/2 lg:-right-8 lg:left-auto lg:top-12" data-streams="6" data-seed="29" aria-hidden="true"></div>
                 </div>
                 <div class="relative w-half h-auto px-4 py-4 mx-auto sm:max-w-md sm:px-6 lg:px-0 lg:py-20">
                     <div class="overflow-hidden shadow-xl rounded-2xl">
@@ -412,7 +469,8 @@
     </div>
     
     <div class="relative my-4">
-        <div class="lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
+        <div class="bit-breeze bit-breeze--fill" data-streams="4" data-seed="88" aria-hidden="true"></div>
+        <div class="relative lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
             
             <div class="relative sm:py-8 lg:py-0">
                 <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
@@ -521,7 +579,7 @@
 -->
     
     <div class="relative mt-12 overflow-hidden">
-        <!-- IMAGE SLOT: program committee background (was pixel-starfield.svg; suggested classes: absolute inset-0 z-0 h-full w-full object-cover) -->
+        <div class="bit-breeze bit-breeze--fill" data-streams="4" data-seed="42" aria-hidden="true"></div>
         <!-- <div class="lg:mx-auto lg:max-w-7xl lg:px-8"> -->
         <div class="relative z-10 lg:mx-auto lg:max-w-7xl lg:px-8">
             <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
@@ -695,7 +753,8 @@
     
     <!-- PROGRAM (hidden until the schedule is final): fill in the rows and remove the comment markers to publish.
     <div id="program-schedule" class="relative mt-12">
-        <div class="lg:mx-auto lg:max-w-7xl lg:px-8">
+        <div class="bit-breeze bit-breeze--fill" data-streams="6" data-seed="71" aria-hidden="true"></div>
+        <div class="relative lg:mx-auto lg:max-w-7xl lg:px-8">
             <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
             HumanAISE 2027 Program
             </h2>
@@ -777,8 +836,9 @@
     </div>
     -->
     
-    <div class="relative mt-12">
-        <div class="lg:mx-auto lg:max-w-7xl lg:px-8">
+    <div class="relative mt-12 overflow-hidden">
+        <div class="bit-breeze bit-breeze--patch" style="right: 0; top: -6rem;" data-streams="5" data-seed="94" aria-hidden="true"></div>
+        <div class="relative lg:mx-auto lg:max-w-7xl lg:px-8">
             <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
                 Web Chair &amp; Publicity Chair
             </h2>
@@ -801,8 +861,9 @@
             </div>
         </div>
     </div>
-    <div class="relative mt-12">
-        <div class="px-4 sm:px-6 lg:px-8">
+    <div class="relative mt-12 overflow-hidden">
+        <div class="bit-breeze bit-breeze--patch" style="right: 2rem; top: 0;" data-streams="5" data-seed="105" aria-hidden="true"></div>
+        <div class="relative px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
                 <!-- Text content on the left -->
                 <div class="prose prose-lg max-w-none">
@@ -836,9 +897,11 @@
 <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 
 <script src="/js/darkmode.js" defer></script>
+<script src="/js/bit-breeze.js" defer></script>
 <footer class="relative bg-gray-900 pt-24">
+    <div class="bit-breeze bit-breeze--fill bit-breeze--on-dark" data-streams="5" data-seed="123" aria-hidden="true"></div>
 
-    <div class="max-w-md px-4 py-12 mx-auto overflow-hidden sm:max-w-3xl sm:px-6 lg:max-w-7xl lg:px-8">
+    <div class="relative max-w-md px-4 py-12 mx-auto overflow-hidden sm:max-w-3xl sm:px-6 lg:max-w-7xl lg:px-8">
         <nav class="flex flex-wrap justify-center -mx-5 -my-2" aria-label="Footer">
             
             <!-- <div class="px-5 py-2">
